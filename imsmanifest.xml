@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="Manifest_243705077" version="1.1" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <organizations default="_6SfsU6U44CW_course_id2">
+    <organization identifier="_6SfsU6U44CW_course_id2">
+      <title>[E-LER.] Obsługa skarg i reklamacji</title>
+      <item identifier="idd_modul_6_SCO" identifierref="RES_idd_modul_6_SCO" isvisible="true">
+        <title>[E-LER.] Obsługa skarg i reklamacji</title>
+      </item>
+      <metadata>
+        <schema>ADL SCORM</schema>
+        <schemaversion>1.2</schemaversion>
+        <adlcp:location>metadata/_6SfsU6U44CW_course_id2.xml</adlcp:location>
+      </metadata>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES_idd_modul_6_SCO" type="webcontent" adlcp:scormtype="sco" href="index_lms.html">
+      <metadata>
+        <schema>ADL SCORM</schema>
+        <schemaversion>1.2</schemaversion>
+        <adlcp:location>metadata/idd_modul_6_SCO.xml</adlcp:location>
+      </metadata>
+    </resource>
+  </resources>
+</manifest>
